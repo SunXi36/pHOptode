@@ -18,8 +18,8 @@ Description: A comprehensive R package for processing planar optode fluorescence
     pH maps with live data tables; and (5) line transect extraction along user-defined
     polylines to obtain spatial pH profiles.
 License: GPL-3
-URL: https://github.com/sunxi36/pHOptode
-BugReports: https://github.com/sunxi36/pHOptode/issues
+URL: https://github.com/SunXi36/pHOptode
+BugReports: https://github.com/SunXi36/pHOptode/issues
 Encoding: UTF-8
 RoxygenNote: 7.3.0
 Imports:
