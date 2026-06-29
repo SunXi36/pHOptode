@@ -1,0 +1,38 @@
+Package: pHOptode
+Type: Package
+Title: Planar Optode pH Image Analysis Toolkit
+Version: 1.0.0
+Date: 2026-06-29
+Authors@R: c(
+    person("Xi", "Sun", email = "sunxi_36@163.com", role = c("aut", "cre"),
+           comment = c(ORCID = "")),
+    person("Yunnan Academy of Agricultural Sciences", role = "cph")
+    )
+Description: A comprehensive R package for processing planar optode fluorescence
+    images for high-resolution two-dimensional pH mapping in soils and sediments.
+    Provides an interactive Shiny-based GUI for: (1) loading multi-channel fluorescence
+    images and setting pixel-to-distance resolution; (2) building calibration curves
+    via interactive point-clicking on ratio images and Boltzmann sigmoid fitting
+    (single or double-site); (3) computing pH distribution rasters with rotation,
+    cropping, and colorbar controls; (4) interactive point-value extraction from
+    pH maps with live data tables; and (5) line transect extraction along user-defined
+    polylines to obtain spatial pH profiles.
+License: GPL-3
+URL: https://github.com/sunxi36/pHOptode
+BugReports: https://github.com/sunxi36/pHOptode/issues
+Encoding: UTF-8
+RoxygenNote: 7.3.0
+Imports:
+    shiny (>= 1.7.0),
+    raster (>= 3.6),
+    sf (>= 1.0),
+    ggplot2 (>= 3.4.0),
+    dplyr,
+    viridisLite
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Depends:
+    R (>= 4.0.0)
+NeedsCompilation: no

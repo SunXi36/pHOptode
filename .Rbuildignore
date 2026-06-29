@@ -1,0 +1,10 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.Rhistory$
+^\.RData$
+^\.Ruserdata$
+^README\.Rmd$
+^_pkgdown\.yml$
+^docs$
+^\.github$
+^\.vscode$
