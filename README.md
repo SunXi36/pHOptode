@@ -54,12 +54,12 @@ pH = pKa + b * ln((m1 - R) / (R - m2) - 1)
 
 ## 作者
 
-**孙曦 (Xi Sun)** — 云南省农业科学院 — sunxi_36@163.com
+**孙曦、王攀磊、王志远** — 云南省农业科学院 — sunxi_36@163.com
 
 ## 引用
 
-Sun, X. (2026). pHOptode: Planar Optode pH Image Analysis Toolkit. R package version 1.0.0.
+Xi Sun, Panlei Wang, Zhiyuan Wang. (2026). pHOptode: Planar Optode pH Image Analysis Toolkit. R package version 1.0.0. https://github.com/SunXi36/pHOptode
 
 ## 许可证
 
-GPL-3
+MIT
